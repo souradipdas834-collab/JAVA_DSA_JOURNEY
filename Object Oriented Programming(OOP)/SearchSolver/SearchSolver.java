@@ -1,6 +1,6 @@
 package SearchSolver;
-// Parent Class
-public class SearchSolver {
+// Parent  Abstract Class
+public abstract class SearchSolver {
     //1.  Encapsulated field: strictly private to this class
     private int[] arr;
     //2. Constructor  validates and store the array once
@@ -14,11 +14,10 @@ public class SearchSolver {
         }
         this.arr = arr;
     }
-    //4. Procted Getter: Only Child classes can access it
+    //4. Protected Getter: Only Child classes can access it
     protected int[] getArr(){
         return this.arr;
     }
-    public int search(int target){
-        return -1;
-    }  
+    // Abstract method: No body! Child classes must implement this mehod
+    public abstract int search(int target);  
 }

@@ -5,7 +5,7 @@ public class LinearSearchSolver extends SearchSolver {
     public LinearSearchSolver(int[] arr){
         super(arr);
     }
-    @Override 
+    @Override
     public int search(int target){
         int[] arr = getArr();
         return search(arr, target);

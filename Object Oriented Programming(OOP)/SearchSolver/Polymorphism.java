@@ -13,8 +13,5 @@ public class Polymorphism {
         System.out.println("---------------------------------");
         solver = new BinarySearchSolver(sortedArray);
         System.out.println("Found at index: " + solver.search(target));
-    
-    
-    }
-    
+    }   
 }
