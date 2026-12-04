@@ -1,5 +1,6 @@
 package Sorting.problems;
 public class LC268_MissingNumber {
+    // Elements in array lie from [0,n]
     public int missingNumber(int[] nums) {
         int i=0;        
         while(i<nums.length) {
