@@ -11,7 +11,6 @@ public class SortRunner {
         executeSort(new BubbleSort(), data, "Bubble Sort");
         executeSort(new InsertionSort(), data, "Insertion Sort");
         executeSort(new SelectionSort(), data, "Selection Sort");
-    }
-
-    
+        executeSort(new CyclicSort(), new int[]{4, 2, 3, 5, 1}, "Cyclic Sort");
+    }   
 }
