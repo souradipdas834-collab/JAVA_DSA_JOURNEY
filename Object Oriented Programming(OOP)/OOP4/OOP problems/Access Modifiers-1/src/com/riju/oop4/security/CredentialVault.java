@@ -10,12 +10,16 @@ public class CredentialVault {
         this.vaultLabel = vaultLabel;
         setRotationIntervalDays(rotationIntervalDays);
     }
+    public String getOwnerName(){
+        return ownerName;
+    }
     public int getRotationIntervalDays(){
         return rotationIntervalDays;
     }
     public void setRotationIntervalDays(int days){
-        if(days >= 1 && days <= 365){
-            this.rotationIntervalDays = days;
+        if(days < 1 || days > 365){
+            throw new IllegalArgumentException("Rotation interval must be between 1 and 365 days.");
         }
+        this.rotationIntervalDays = days;
     }
 }
