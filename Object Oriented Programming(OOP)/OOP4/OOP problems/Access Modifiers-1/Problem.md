@@ -32,3 +32,4 @@ PipelineStage in com.riju.ci.engine with private String stageName, default (pack
 BuildJob in com.riju.ci.runner extending PipelineStage, with public void configureRetry(int retries) and public long effectiveTimeout().
 
 Expected behavior: BuildJob can read/write timeoutSeconds via inheritance and expose effectiveTimeout(), while retryLimit is accessible only within com.riju.ci.engine and stageName is strictly encapsulated inside PipelineStage.
+

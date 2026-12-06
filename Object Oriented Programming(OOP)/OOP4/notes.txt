@@ -44,3 +44,4 @@ equals Method — Comparing objects; == checks whether two reference variables p
 instanceof Operator — Runtime type check (obj instanceof ClassName) verifying whether an object is an instance of a class or its subclass before casting.
 
 getClass Method — Returns runtime Class<?> metadata/information (obj.getClass()) stored in method/class metadata area.
+
