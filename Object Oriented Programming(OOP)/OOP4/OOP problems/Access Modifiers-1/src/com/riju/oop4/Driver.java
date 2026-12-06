@@ -56,7 +56,7 @@ public class Driver {
 
         // Invalid retry and negative timeout edge cases
         expectIllegalArgument("retries = -1", () -> job.configureRetry(-1));
-        expectIllegalArgument("retries = 11", () -> job.configureRetry(11));
+        expectIllegalArgument("retries = 10", () -> job.configureRetry(10));
         expectIllegalArgument("timeout = -5L", () -> job.setTimeoutSeconds(-5L));
         System.out.println("Effective timeout after rejected negative update: " + job.effectiveTimeout());
     }

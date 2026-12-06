@@ -40,6 +40,19 @@ Welcome to my dedicated space for mastering Data Structures and Algorithms (DSA)
 8. **[LeetCode 1365 - How Many Numbers Are Smaller Than Current Number](./Arrays/1365_HowManyNumbersAreSmallerThanCurrentNumber.java)** | Time: $O(n)$ \| Space: $O(1)$
 9. **[LeetCode 1389 - Create Target Array In Given Order](./Arrays/1389_CreateTargetArrayInGivenOrder.java)** | Time: $O(n^2)$ \| Space: $O(n)$
 
+---
+
+## 🔐 Password Generator
+
+A command-line password generator using Java's `SecureRandom`. Choose a password length (8–128) and which character groups to include. At least one character from every selected group is guaranteed.
+
+Run from the repository root with Java 17 or newer:
+
+```powershell
+java PasswordGenerator\PasswordGenerator.java
+```
+
+The generator does not save passwords; store generated passwords in a trusted password manager.
 
 ---
 *Feel free to explore the folders to check my implementation logic! Tracker maintained daily.*
